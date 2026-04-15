@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Welcome</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="/static/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+
+<video autoplay muted loop id="bgVideo">
+  <source src="{{ url_for('static', filename='11909795_1920_1080_24fps.mp4') }}" type="video/mp4">
+</video>
+
+<div class="container">
+  <div class="card">
+
+    <h1 class="main-title">
+      Intelligent Text<br>Correction System
+    </h1>
+
+    <p class="subtitle">Enhancing Writing with AI</p>
+
+    <div class="team-box">
+      <h3>Team Members</h3>
+      <ul>
+        <li class="leader">BCS2024379 — Mujahid Hussain</li>
+        <li>BCS2024356 — Uzair Mirza</li>
+        <li>BCS2024365 — Atir Khan</li>
+        <li>BCS2024381 — Mohd Raza</li>
+        <li>BCS2024399 — Aisha Khan</li>
+        <li>BCS2024402 — Junaid Raza</li>
+        <li>BCS2024567 — Farhan Irshad Khan</li>
+        <li>BCS2024568 — Mohd Shahran</li>
+        <li>BCS2024358 — Deepak Kumar</li>
+      </ul>
+    </div>
+
+    <button class="enter-btn" onclick="enterApp()">Enter Experience</button>
+
+  </div>
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>

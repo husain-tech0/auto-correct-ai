@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Auto Correct Keyboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<video autoplay muted loop id="bgVideo">
+  <source src="{{ url_for('static', filename='8128359-uhd_3840_2160_25fps.mp4') }}">
+</video>
+
+<div class="container">
+  <div class="card">
+
+    <h1>Auto Correct Keyboard (NPL) </h1>
+    <p class="subtitle">Real-Time Spell Correction</p>
+
+    <textarea id="textInput" placeholder="Type here..."></textarea>
+
+    <div class="output-box">
+      <p id="outputText">---</p>
+    </div>
+
+  </div>
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
